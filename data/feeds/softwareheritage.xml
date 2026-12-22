@@ -12,13 +12,13 @@
 	<atom:link href="https://www.softwareheritage.org/tag/codemeta/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.softwareheritage.org/tag/codemeta/</link>
 	<description></description>
-	<lastBuildDate>Fri, 02 Oct 2026 07:19:35 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 12:26:29 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=7.1.2</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 <image>
 	<url>https://www.softwareheritage.org/wp-content/uploads/2015/08/cropped-swh-logo-32x32.png</url>
@@ -28,6 +28,52 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>How SoFAIR and COAR-Notify put research software reuse on OSPOs radars</title>
+		<link>https://www.softwareheritage.org/2026/12/17/sofair-and-coar-notify-on-ospo-radars/</link>
+		
+		<dc:creator><![CDATA[Melissa Draper]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 12:26:29 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[citations]]></category>
+		<category><![CDATA[COAR-Notify]]></category>
+		<category><![CDATA[Codemeta]]></category>
+		<category><![CDATA[OSPO-Radar]]></category>
+		<category><![CDATA[research software]]></category>
+		<category><![CDATA[RSMD]]></category>
+		<category><![CDATA[Sloan Foundation]]></category>
+		<category><![CDATA[SoFAIR]]></category>
+		<guid isPermaLink="false">https://www.softwareheritage.org/?p=50187</guid>
+
+					<description><![CDATA[<p>SoFAIR's workflow links software to citations in research. Its use of COAR-Notify means that data will soon be more findable for OSPOs.</p>
+<p>The post <a href="https://www.softwareheritage.org/2026/12/17/sofair-and-coar-notify-on-ospo-radars/">How SoFAIR and COAR-Notify put research software reuse on OSPOs radars</a> appeared first on <a href="https://www.softwareheritage.org">Software Heritage</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>CodeMeta v4.0: a richer vocabulary for software metadata</title>
+		<link>https://www.softwareheritage.org/2026/11/12/codemeta-v4-0-a-richer-vocabulary-for-software-metadata/</link>
+		
+		<dc:creator><![CDATA[Melissa Draper]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 18:23:53 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[Codemeta]]></category>
+		<category><![CDATA[OSPO-Radar]]></category>
+		<category><![CDATA[research software]]></category>
+		<category><![CDATA[Sloan Foundation]]></category>
+		<category><![CDATA[Software Heritage Archive]]></category>
+		<category><![CDATA[SWHID]]></category>
+		<guid isPermaLink="false">https://www.softwareheritage.org/?p=49817</guid>
+
+					<description><![CDATA[<p>Introducing the latest release of the CodeMeta vocabulary. The new v4.0 brings a load of new properties and better alignment with Schema.org.</p>
+<p>The post <a href="https://www.softwareheritage.org/2026/11/12/codemeta-v4-0-a-richer-vocabulary-for-software-metadata/">CodeMeta v4.0: a richer vocabulary for software metadata</a> appeared first on <a href="https://www.softwareheritage.org">Software Heritage</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Metadata fatigue is not a fatality</title>
 		<link>https://www.softwareheritage.org/2026/10/01/metadata-fatigue-is-not-a-fatality/</link>
 		
